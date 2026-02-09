@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Редагування — Nail Admin</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f8f0f2; display: flex; align-items: center; min-height: 100vh; }
+        .edit-card { border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); background: white; padding: 40px; width: 100%; max-width: 500px; margin: auto; }
+        .btn-save { background-color: #dc3545; border: none; color: white; border-radius: 10px; padding: 12px; font-weight: bold; }
+    </style>
+</head>
+<body>
+<div class="edit-card">
+    <h3 class="mb-4 fw-bold text-center">Редагувати послугу</h3>
+    <form method="POST">
+        <label class="small fw-bold">Назва</label><input type="text" name="name" class="form-control mb-3" value="{{service.name}}" required>
+        <label class="small fw-bold">Ціна (₴)</label><input type="number" name="price" class="form-control mb-3" value="{{service.price}}" required>
+        <label class="small fw-bold">Тривалість (хв)</label><input type="number" name="duration" class="form-control mb-4" value="{{service.duration}}" required>
+        <button type="submit" class="btn btn-save w-100 mb-2">ЗБЕРЕГТИ</button>
+        <a href="/admin" class="btn btn-light w-100">Скасувати</a>
+    </form>
+</div>
+</body>
+</html>
