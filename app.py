@@ -179,4 +179,7 @@ def slots(date, duration): return jsonify(get_free_slots(date, duration))
 
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    # Render передає порт через змінну оточення PORT
+    port = int(os.environ.get("PORT", 5000))
+    # Хост обов'язково має бути 0.0.0.0 для деплою
+    app.run(host='0.0.0.0', port=port)
